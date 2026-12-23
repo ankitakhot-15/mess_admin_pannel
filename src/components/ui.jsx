@@ -8,8 +8,8 @@ export function Button({ variant = 'primary', size, loading, disabled, children,
 
 const TONES = {
   green: ['ACTIVE', 'ACCEPTED', 'DELIVERED', 'READY', 'PAID', 'true'],
-  amber: ['PENDING', 'PLACED', 'PAYMENT_PENDING', 'PREPARING', 'OUT_FOR_DELIVERY'],
-  red: ['REJECTED', 'BLOCKED', 'CANCELLED', 'INACTIVE', 'false'],
+  amber: ['PENDING', 'PLACED', 'PAYMENT_PENDING', 'PREPARING', 'OUT_FOR_DELIVERY', 'PAUSED', 'SCHEDULED', 'Not available'],
+  red: ['REJECTED', 'BLOCKED', 'CANCELLED', 'INACTIVE', 'EXPIRED', 'false'],
 };
 export function Badge({ value }) {
   const v = String(value ?? '-');

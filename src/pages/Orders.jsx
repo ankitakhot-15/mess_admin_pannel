@@ -21,6 +21,9 @@ function Detail({ id, onClose }) {
             <dt>Customer</dt><dd>{o.customerName} <small>{o.customerMobile}</small></dd>
             <dt>Mess</dt><dd>{o.mavshiName}</dd>
             <dt>Plan</dt><dd>{o.plan} <small>{o.startDate} to {o.endDate}</small></dd>
+            {(o.subscriptionStatus || o.status === 'PAUSED' || o.totalPausedDays != null) && <>
+              <dt>Subscription</dt><dd>{o.subscriptionStatus || (o.status === 'PAUSED' ? 'PAUSED' : 'ACTIVE')} <small>{o.totalPausedDays ?? 0} paused day(s)</small></dd>
+            </>}
             <dt>Deliver to</dt><dd>{o.delivery?.address}, {pin(o)}</dd>
             <dt>Delivery boy</dt><dd>{o.deliveryBoy ? `${o.deliveryBoy.name} (${o.deliveryBoy.mobile})` : 'Not assigned'}</dd>
             <dt>Payment</dt><dd>{o.payment?.method} <Badge value={o.payment?.status} /></dd>

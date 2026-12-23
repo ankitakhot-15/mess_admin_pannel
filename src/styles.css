@@ -47,3 +47,4 @@ td{padding:12px;border-bottom:1px solid var(--line);vertical-align:middle}tbody 
 .notes{list-style:none;margin:12px 0 0;padding:0}.notes li{display:flex;justify-content:space-between;gap:12px;padding:14px 12px;border-bottom:1px solid var(--line);border-left:4px solid transparent;flex-wrap:wrap}
 .notes li.unread{background:#fbf6e8;border-left-color:var(--saffron)}.notes p{color:var(--muted)}
 .timeline{list-style:none;padding:0;margin:0;display:grid;gap:8px}.timeline span{color:var(--muted);margin-left:6px}
+.subscription-note{padding:10px 12px;border-radius:8px;background:#edf5f1;border:1px solid #d7e7df;color:var(--leaf);margin-bottom:14px}

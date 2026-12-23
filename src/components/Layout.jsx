@@ -4,7 +4,7 @@ import { useAuth } from '../context/AuthContext';
 import { useNotifications } from '../context/NotificationContext';
 
 const NAV = [
-  ['/', 'Dashboard'], ['/mavshis', 'Mess requests'], ['/orders', 'Orders'],
+  ['/', 'Dashboard'], ['/mavshis', 'Mess requests'], ['/orders', 'Orders'], ['/subscriptions', 'Subscriptions'],
   ['/users', 'Users'], ['/delivery-boys', 'Delivery boys'], ['/notifications', 'Notifications'], ['/plans', 'Mess plans'], ['/settings', 'Delivery settings'],
 ];
 

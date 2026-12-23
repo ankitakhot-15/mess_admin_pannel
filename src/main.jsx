@@ -13,6 +13,7 @@ import Plans from './pages/Plans';
 import Settings from './pages/Settings';
 import Notifications from './pages/Notifications';
 import DeliveryBoys from './pages/DeliveryBoys';
+import Subscriptions from './pages/Subscriptions';
 import { NotificationProvider } from './context/NotificationContext';
 import './styles.css';
 
@@ -28,6 +29,7 @@ createRoot(document.getElementById('root')).render(
               <Route index element={<Dashboard />} />
               <Route path="mavshis" element={<Mavshis />} />
               <Route path="orders" element={<Orders />} />
+              <Route path="subscriptions" element={<Subscriptions />} />
               <Route path="users" element={<Users />} />
               <Route path="delivery-boys" element={<DeliveryBoys />} />
               <Route path="notifications" element={<Notifications />} />

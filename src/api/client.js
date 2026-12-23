@@ -66,8 +66,20 @@ export const admin = {
   resetPassword: (id, b) => patch(`/admin/users/${id}/password`, b),
   sendNotification: (b) => post('/admin/notifications/send', clean(b)),
   sentNotifications: (p) => get('/admin/notifications/sent', p),
+  subscriptions: (p) => get('/admin/subscriptions', p),
+  subscription: (id) => get(`/admin/subscriptions/${id}`),
+  createSubscription: (b) => post('/admin/subscriptions', b),
+  renewSubscription: (id, b) => post(`/admin/subscriptions/${id}/renew`, clean(b)),
   settings: () => get('/admin/settings'),
   saveSettings: (b) => put('/admin/settings', b),
+};
+
+export const customer = {
+  subscriptions: () => get('/customer/subscriptions'),
+  subscription: (id) => get(`/customer/subscriptions/${id}`),
+  createSubscription: (b) => post('/customer/subscriptions', b),
+  pauseSubscription: (id, b) => post(`/customer/subscriptions/${id}/pause`, b),
+  renewSubscription: (id, b) => post(`/customer/subscriptions/${id}/renew`, clean(b)),
 };
 
 // Admin's own inbox (shared /notifications routes)
